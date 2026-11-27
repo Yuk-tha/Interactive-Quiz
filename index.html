@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="quiz-container">
+
+        <header class="header">
+            <h1>Interactive Quiz</h1>
+            <p>Test your knowledge and challenge yourself!</p>
+        </header>
+
+        <section class="quiz-card" id="quizCard">
+
+            <div class="quiz-top">
+                <span id="questionNumber">Question 1 of 10</span>
+                <span id="scoreDisplay">Score: 0</span>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <h2 id="questionText">Question will appear here</h2>
+
+            <div class="options-container" id="optionsContainer">
+                <!-- Options will be generated here -->
+            </div>
+
+            <p id="feedback" class="feedback"></p>
+
+            <button id="nextBtn" disabled>Next Question</button>
+
+        </section>
+
+        <section class="result-card" id="resultCard">
+
+            <div class="result-icon">🏆</div>
+
+            <h2>Quiz Completed!</h2>
+
+            <p>Your final score is</p>
+
+            <h1 id="finalScore">0 / 10</h1>
+
+            <p id="resultMessage">Great effort!</p>
+
+            <button id="restartBtn">Play Again</button>
+
+        </section>
+
+        <footer>
+            <p>Interactive Quiz App | Learn Something New</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
